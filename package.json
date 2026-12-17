@@ -1,0 +1,1 @@
+{"description":"ZIG Tech Store — Arabic RTL tech e-commerce demo (networking, CCTV, attendance, VoIP). Demo prices, no real payment.","license":"MIT","name":"zigtech-store","private":true,"scripts":{"start":"python3 -m http.server 8080","test":"node --test tests/cart.test.js"},"version":"1.0.0"}
